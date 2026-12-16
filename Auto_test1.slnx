@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Auto_test1/Auto_test1.csproj" />
+  <Project Path="auto_tests1.Tests/auto_tests1.Tests.csproj" />
+</Solution>
