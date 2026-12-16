@@ -49,13 +49,21 @@ namespace auto_tests1.Tests
             Discount_Calculator calculator = new Discount_Calculator();
             Assert.Throws<ArgumentOutOfRangeException>(() => calculator.discount10_Input("-1000"));
         }
-        [Fact]
-        public void input_Discount_letters()
+        //[Fact]
+        //public void input_Discount_letters()
+        //{
+        //    Discount_Calculator calculator = new Discount_Calculator();
+        //    Assert.Throws<FormatException>(() => calculator.discount10_Input("letters"));
+        //}
+        [Theory]
+        [InlineData("abc")]
+        [InlineData("привет")]
+        [InlineData("@#$%")]
+        [InlineData("100abc")]
+        public void input_Discount_notNumber(string input)
         {
             Discount_Calculator calculator = new Discount_Calculator();
-            Assert.Throws<FormatException>(() => calculator.discount10_Input("letters"));
+            Assert.Throws<FormatException>(() => calculator.discount10_Input(input));
         }
-
-
     }
 }
