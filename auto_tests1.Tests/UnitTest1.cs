@@ -29,6 +29,13 @@ namespace auto_tests1.Tests
             Assert.Equal(0, result);
         }
 
+        [Fact]
+        public void T4_Discount_negativeprice_return_ThrowsException()
+        {
+            Discount_Calculator calculator = new Discount_Calculator();        
+            Assert.Throws<ArgumentOutOfRangeException>(()=> calculator.discount10(-100));
+        }
+
 
     }
 }

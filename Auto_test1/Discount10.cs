@@ -8,7 +8,13 @@ namespace Auto_test1
     {
         public int discount10(int price)
         {
+            if (price < 0)
+            {
+                throw new ArgumentOutOfRangeException(nameof(price));
+            }
             return price - price / 10;
         }
+        
     }
+
 }
