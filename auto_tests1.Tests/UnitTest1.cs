@@ -36,6 +36,5 @@ namespace auto_tests1.Tests
             Assert.Throws<ArgumentOutOfRangeException>(()=> calculator.discount10(-100));
         }
 
-
     }
 }

@@ -5,7 +5,8 @@ using System.Text;
 namespace Auto_test1
 {
     public class Discount_Calculator
-    {
+    {    
+
         public int discount10(int price)
         {
             if (price < 0)
@@ -14,7 +15,12 @@ namespace Auto_test1
             }
             return price - price / 10;
         }
-        
+        public int discount10_Input(string input)
+        {
+            int price = int.Parse(input);
+            return discount10(price);
+        }
+
     }
 
 }
